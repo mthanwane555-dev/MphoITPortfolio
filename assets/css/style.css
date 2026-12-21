@@ -15,57 +15,37 @@ html {
 
 body {
     font-family: Arial, Helvetica, sans-serif;
-    background: #0b1120;
-    color: #ffffff;
-    line-height: 1.7;
-    text-align: center;
-    position: relative;
-    isolation: isolate;
-    min-height: 100vh;
-}
-
-/* =========================================
-   ANIMATED BACKGROUND IMAGE
-   ========================================= */
-
-body::before {
-    content: "";
-    position: fixed;
-    inset: -4%;
-    z-index: -1;
-
+    background-color: #0b1120;
     background-image:
         linear-gradient(
-            rgba(5, 12, 25, 0.48),
-            rgba(5, 12, 25, 0.65)
+            rgba(5, 12, 25, 0.55),
+            rgba(5, 12, 25, 0.72)
         ),
         url("../images/portfolio-background.webp");
-
     background-size: cover;
     background-position: center;
     background-repeat: no-repeat;
+    background-attachment: fixed;
 
-    opacity: 1;
+    color: #ffffff;
+    line-height: 1.7;
+    text-align: center;
+    min-height: 100vh;
 
     animation: backgroundMotion 35s ease-in-out infinite alternate;
-
-    pointer-events: none;
-    will-change: transform;
 }
 
 @keyframes backgroundMotion {
-    0% {
-        transform: scale(1) translate3d(0, 0, 0);
+    from {
+        background-position: center center;
     }
 
-    100% {
-        transform: scale(1.10) translate3d(-1%, -1%, 0);
+    to {
+        background-position: 52% 48%;
     }
 }
 
-/* =========================================
-   HEADER AND NAVIGATION
-   ========================================= */
+/* HEADER AND NAVIGATION */
 
 header {
     width: 100%;
@@ -93,6 +73,10 @@ header {
     text-decoration: none;
 }
 
+.logo span {
+    color: #3b82f6;
+}
+
 .nav-links {
     display: flex;
     justify-content: center;
@@ -116,9 +100,7 @@ header {
     font-weight: 700;
 }
 
-/* =========================================
-   MAIN CONTENT
-   ========================================= */
+/* MAIN CONTENT */
 
 main {
     width: 100%;
@@ -153,9 +135,7 @@ main {
     font-size: 17px;
 }
 
-/* =========================================
-   HOME PAGE HERO
-   ========================================= */
+/* HOME PAGE */
 
 .hero {
     min-height: 75vh;
@@ -169,6 +149,14 @@ main {
     justify-content: center;
     align-items: center;
     text-align: center;
+}
+
+.eyebrow {
+    color: #60a5fa;
+    font-size: 13px;
+    font-weight: 700;
+    letter-spacing: 3px;
+    margin-bottom: 20px;
 }
 
 .hero h1 {
@@ -188,10 +176,9 @@ main {
     margin-bottom: 30px;
 }
 
-/* =========================================
-   BUTTONS
-   ========================================= */
+/* BUTTONS */
 
+.hero-buttons,
 .button-container {
     display: flex;
     justify-content: center;
@@ -231,9 +218,7 @@ main {
     transform: translateY(-3px);
 }
 
-/* =========================================
-   CONTENT CARDS
-   ========================================= */
+/* CONTENT CARDS */
 
 .content-card {
     width: 100%;
@@ -267,9 +252,7 @@ main {
     color: #cbd5e1;
 }
 
-/* =========================================
-   PROJECT GRID
-   ========================================= */
+/* PROJECTS */
 
 .project-grid {
     width: 100%;
@@ -294,9 +277,7 @@ main {
     font-size: 13px;
 }
 
-/* =========================================
-   SKILLS GRID AND LOGOS
-   ========================================= */
+/* SKILLS */
 
 .skills-grid {
     width: 100%;
@@ -348,9 +329,7 @@ main {
     font-weight: 600;
 }
 
-/* =========================================
-   CONTACT SECTION
-   ========================================= */
+/* CONTACT */
 
 .contact-details {
     max-width: 700px;
@@ -379,9 +358,7 @@ main {
     color: #93c5fd;
 }
 
-/* =========================================
-   FOOTER
-   ========================================= */
+/* FOOTER */
 
 footer {
     width: 100%;
@@ -399,11 +376,13 @@ footer {
     -webkit-backdrop-filter: blur(10px);
 }
 
-/* =========================================
-   RESPONSIVE DESIGN
-   ========================================= */
+/* RESPONSIVE DESIGN */
 
 @media (max-width: 768px) {
+    body {
+        background-attachment: scroll;
+    }
+
     .navbar {
         flex-direction: column;
     }
@@ -452,20 +431,20 @@ footer {
     }
 }
 
-/* =========================================
-   ACCESSIBILITY
-   ========================================= */
+/* ACCESSIBILITY */
 
 @media (prefers-reduced-motion: reduce) {
     html {
         scroll-behavior: auto;
     }
 
+    body {
+        animation: none;
+    }
+
     *,
     *::before,
     *::after {
-        animation-duration: 0.01ms !important;
-        animation-iteration-count: 1 !important;
         transition-duration: 0.01ms !important;
     }
 }
