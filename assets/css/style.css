@@ -418,3 +418,18 @@ footer {
         font-size: 16px;
     }
 }
+/* FORCE ALL BACKGROUND MOVEMENT OFF */
+
+body,
+body::before,
+body::after {
+    animation: none !important;
+    transition: none !important;
+    transform: none !important;
+    background-attachment: scroll !important;
+}
+
+body::before,
+body::after {
+    content: none !important;
+}
