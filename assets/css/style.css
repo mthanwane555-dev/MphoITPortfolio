@@ -1,6 +1,6 @@
 
 /* =========================================
-   MPHО IT PORTFOLIO — MAIN STYLESHEET
+   MPHO IT PORTFOLIO — MAIN STYLESHEET
    ========================================= */
 
 * {
@@ -31,18 +31,6 @@ body {
     line-height: 1.7;
     text-align: center;
     min-height: 100vh;
-
-    animation: backgroundMotion 35s ease-in-out infinite alternate;
-}
-
-@keyframes backgroundMotion {
-    from {
-        background-position: center center;
-    }
-
-    to {
-        background-position: 52% 48%;
-    }
 }
 
 /* HEADER AND NAVIGATION */
@@ -428,23 +416,5 @@ footer {
 
     .hero-description {
         font-size: 16px;
-    }
-}
-
-/* ACCESSIBILITY */
-
-@media (prefers-reduced-motion: reduce) {
-    html {
-        scroll-behavior: auto;
-    }
-
-    body {
-        animation: none;
-    }
-
-    *,
-    *::before,
-    *::after {
-        transition-duration: 0.01ms !important;
     }
 }
