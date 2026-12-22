@@ -1,0 +1,324 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="TripLog mobile vehicle logbook application by Mpho Thanwane."
+    />
+    <title>TripLog | Mpho Thanwane</title>
+    <link rel="stylesheet" href="../assets/css/style.css" />
+
+    <style>
+      .triplog-page {
+        width: 100%;
+        max-width: 1050px;
+        margin: 0 auto;
+        padding: 65px 24px;
+        text-align: left;
+      }
+
+      .triplog-intro {
+        max-width: 750px;
+        margin-bottom: 65px;
+      }
+
+      .triplog-intro h1 {
+        font-size: clamp(2.5rem, 6vw, 4rem);
+        margin: 15px 0;
+      }
+
+      .triplog-intro p,
+      .triplog-section p {
+        color: #cbd5e1;
+        font-size: 1rem;
+        line-height: 1.8;
+        margin-bottom: 15px;
+        max-width: 850px;
+      }
+
+      .triplog-section {
+        margin-bottom: 60px;
+      }
+
+      .triplog-section h2 {
+        font-size: 28px;
+        margin-bottom: 18px;
+        color: #fff;
+      }
+
+      .triplog-screenshots,
+      .triplog-feature-grid {
+        display: grid;
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 24px;
+        margin-top: 25px;
+      }
+
+      .triplog-screenshot,
+      .triplog-feature,
+      .triplog-note {
+        background: rgba(15, 23, 42, 0.94);
+        border: 1px solid rgba(148, 163, 184, 0.2);
+        border-radius: 14px;
+        padding: 20px;
+      }
+
+      .triplog-screenshot img {
+        display: block;
+        width: 100%;
+        height: auto;
+        border-radius: 10px;
+      }
+
+      .triplog-screenshot p {
+        margin: 15px 0 0;
+        font-size: 0.9rem;
+      }
+
+      .triplog-feature h3 {
+        color: #38bdf8;
+        margin-bottom: 10px;
+      }
+
+      .triplog-feature p {
+        margin: 0;
+        font-size: 0.95rem;
+      }
+
+      .triplog-tech {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 10px;
+        margin: 22px 0;
+      }
+
+      .triplog-tech span {
+        background: rgba(56, 189, 248, 0.12);
+        border: 1px solid rgba(56, 189, 248, 0.3);
+        color: #7dd3fc;
+        border-radius: 20px;
+        padding: 8px 14px;
+        font-size: 0.85rem;
+      }
+
+      .triplog-note {
+        border-left: 3px solid #38bdf8;
+        margin-top: 20px;
+      }
+
+      .triplog-note strong {
+        color: #38bdf8;
+      }
+
+      .triplog-note p {
+        margin: 10px 0 0;
+      }
+
+      .triplog-back {
+        margin-top: 40px;
+      }
+
+      @media (max-width: 650px) {
+        .triplog-page {
+          padding: 40px 18px;
+        }
+
+        .triplog-screenshots,
+        .triplog-feature-grid {
+          grid-template-columns: 1fr;
+        }
+
+        .triplog-section h2 {
+          font-size: 24px;
+        }
+      }
+    </style>
+  </head>
+
+  <body>
+    <header>
+      <nav class="navbar">
+        <a href="../index.html" class="logo">MPHO<span>.</span></a>
+        <ul class="nav-links">
+          <li><a href="../index.html">Home</a></li>
+          <li><a href="../about.html">About</a></li>
+          <li><a href="../projects.html" class="active">Projects</a></li>
+          <li><a href="../skills.html">Skills</a></li>
+          <li><a href="../contact.html">Contact</a></li>
+        </ul>
+      </nav>
+    </header>
+
+    <main class="triplog-page">
+      <section class="triplog-intro">
+        <p class="eyebrow">MOBILE APPLICATION DEVELOPMENT</p>
+        <h1>TripLog<span style="color: #38bdf8">.</span></h1>
+        <p>
+          A mobile vehicle logbook application designed to make recording trips,
+          tracking mileage and maintaining vehicle travel records easier.
+        </p>
+        <span class="project-status">In Development</span>
+      </section>
+
+      <section class="triplog-section">
+        <p class="eyebrow">THE PROBLEM</p>
+        <h2>Keeping track of every kilometre.</h2>
+        <p>
+          Recording vehicle mileage manually can become repetitive and difficult
+          to maintain. Drivers need to keep accurate odometer readings, remember
+          their trips and distinguish between business and private travel.
+        </p>
+        <p>
+          TripLog explores how a mobile application can bring these activities
+          together in one place, reducing reliance on handwritten records and
+          disconnected spreadsheets.
+        </p>
+      </section>
+
+      <section class="triplog-section">
+        <p class="eyebrow">THE SOLUTION</p>
+        <h2>A logbook that travels with you.</h2>
+        <p>
+          TripLog provides a central place to manage vehicle mileage and daily
+          travel records. It combines odometer tracking, trip classification,
+          location-aware functionality and Excel reporting.
+        </p>
+      </section>
+
+      <section class="triplog-section">
+        <p class="eyebrow">APPLICATION PREVIEW</p>
+        <h2>Take a look inside.</h2>
+        <p>
+          These are screenshots from the actual TripLog application during
+          development.
+        </p>
+
+        <div class="triplog-screenshots">
+          <div class="triplog-screenshot">
+            <img
+              src="../assets/images/projects/triplog/triplog-dashboard.webp"
+              alt="TripLog dashboard"
+            />
+            <p>
+              <strong>Today dashboard</strong><br />
+              An overview of odometer readings, daily kilometres and monthly
+              mileage.
+            </p>
+          </div>
+
+          <div class="triplog-screenshot">
+            <img
+              src="../assets/images/projects/triplog/triplog-quick-actions.webp"
+              alt="TripLog quick actions"
+            />
+            <p>
+              <strong>Quick actions</strong><br />
+              Shortcuts for recording kilometres and marking days without
+              vehicle use.
+            </p>
+          </div>
+        </div>
+      </section>
+
+      <section class="triplog-section">
+        <p class="eyebrow">WHAT IT CAN DO</p>
+        <h2>Features and functionality.</h2>
+
+        <div class="triplog-feature-grid">
+          <div class="triplog-feature">
+            <h3>Odometer tracking</h3>
+            <p>
+              Maintains opening and closing readings to help calculate distance
+              travelled.
+            </p>
+          </div>
+          <div class="triplog-feature">
+            <h3>Daily mileage</h3>
+            <p>
+              Records daily kilometres and contributes to mileage summaries.
+            </p>
+          </div>
+          <div class="triplog-feature">
+            <h3>Business and private travel</h3>
+            <p>
+              Separates business and private mileage for easier record-keeping.
+            </p>
+          </div>
+          <div class="triplog-feature">
+            <h3>No-car-day recording</h3>
+            <p>Allows a day without vehicle use to be recorded.</p>
+          </div>
+          <div class="triplog-feature">
+            <h3>Location-aware functionality</h3>
+            <p>
+              Uses location services to support home-arrival detection and
+              mileage reminders.
+            </p>
+          </div>
+          <div class="triplog-feature">
+            <h3>Excel logbook export</h3>
+            <p>
+              Generates Excel spreadsheets so trip records can be reviewed
+              outside the application.
+            </p>
+          </div>
+        </div>
+      </section>
+
+      <section class="triplog-section">
+        <p class="eyebrow">UNDER THE HOOD</p>
+        <h2>Technology used.</h2>
+        <p>
+          TripLog combines a mobile application framework, local data storage,
+          location services and spreadsheet generation.
+        </p>
+
+        <div class="triplog-tech">
+          <span>Flutter</span>
+          <span>Dart</span>
+          <span>JSON</span>
+          <span>SharedPreferences</span>
+          <span>Geolocator</span>
+          <span>Excel (.xlsx)</span>
+        </div>
+
+        <p>
+          Application data is stored locally using SharedPreferences, with JSON
+          serialization used to structure and convert stored information.
+        </p>
+      </section>
+
+      <section class="triplog-section">
+        <p class="eyebrow">WHAT I'M LEARNING</p>
+        <h2>Building, testing and improving.</h2>
+        <p>
+          Developing TripLog has given me practical experience with mobile
+          application structure, data handling, odometer calculations, local
+          persistence and integrating device functionality.
+        </p>
+
+        <div class="triplog-note">
+          <strong>Current development focus</strong>
+          <p>
+            Continuing to improve the application, test its functionality and
+            refine the vehicle logging workflow.
+          </p>
+        </div>
+      </section>
+
+      <div class="triplog-back">
+        <a href="../projects.html" class="btn btn-primary"
+          >Back to all projects</a
+        >
+      </div>
+    </main>
+
+    <footer>
+      <p>
+        &copy; 2026 Mpho Thanwane. Built with purpose and a lot of learning.
+      </p>
+    </footer>
+  </body>
+</html>

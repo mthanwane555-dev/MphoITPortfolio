@@ -5,11 +5,59 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <meta
       name="description"
-      content="Practical IT projects by Mpho Thanwane."
+      content="Explore software, database and IT projects by Mpho Thanwane."
     />
     <title>Projects | Mpho Thanwane</title>
     <link rel="stylesheet" href="assets/css/style.css" />
+
+    <style>
+      .project-link {
+        display: block;
+        height: 100%;
+        color: inherit;
+        text-decoration: none;
+        border-radius: 12px;
+        cursor: pointer;
+      }
+
+      .project-link .content-card {
+        height: 100%;
+        max-width: none;
+        margin: 0;
+        transition:
+          border-color 0.2s ease,
+          transform 0.2s ease;
+      }
+
+      .project-link:hover .content-card {
+        border-color: #38bdf8;
+        transform: translateY(-4px);
+      }
+
+      .project-link:focus-visible {
+        outline: 2px solid #38bdf8;
+        outline-offset: 4px;
+      }
+
+      .project-visit {
+        display: inline-block;
+        margin-top: 16px;
+        color: #38bdf8;
+        font-weight: bold;
+        font-size: 0.9rem;
+      }
+
+      .project-grid {
+        align-items: stretch;
+      }
+
+      .project-grid > .content-card {
+        max-width: none;
+        margin: 0;
+      }
+    </style>
   </head>
+
   <body>
     <header>
       <nav class="navbar">
@@ -27,57 +75,177 @@
 
     <main>
       <section class="page-section">
-        <p class="eyebrow">MY WORK</p>
+        <p class="eyebrow">MY WORK & EXPERIMENTS</p>
 
-        <h1>Practical <span>projects.</span></h1>
+        <h1>
+          Ideas are good.
+          <span>Building them is better.</span>
+        </h1>
 
         <p class="page-description">
-          A collection of projects demonstrating my technical development,
-          problem-solving approach and interest in real-world IT solutions.
+          This is where I put what I learn into practice. Explore the projects
+          I'm developing, the problems I'm trying to solve and the technologies
+          I'm learning along the way.
         </p>
 
         <div class="project-grid">
-          <article class="content-card">
-            <h2>TripLog</h2>
-            <p>
-              A mobile application project focused on recording vehicle trips
-              and tracking odometer readings.
-            </p>
-            <span class="project-status">In Development</span>
-          </article>
+          <!-- TRIPLOG: CLICKABLE -->
+          <a
+            href="projects/triplog.html"
+            class="project-link"
+            aria-label="Explore the TripLog project"
+          >
+            <article class="content-card">
+              <p class="eyebrow">MOBILE DEVELOPMENT</p>
+              <h2>TripLog</h2>
 
+              <p>
+                <strong>The problem:</strong>
+                Keeping accurate vehicle mileage and travel records manually can
+                be repetitive and difficult to maintain.
+              </p>
+
+              <p>
+                <strong>My solution:</strong>
+                A mobile vehicle logbook that records daily trips, tracks
+                odometer readings and organises business and private travel.
+              </p>
+
+              <p>
+                <strong>Technology:</strong>
+                Flutter, Dart, JSON, SharedPreferences, Geolocator and Excel.
+              </p>
+
+              <span class="project-status">In Development</span>
+
+              <span class="project-visit">Explore project</span>
+            </article>
+          </a>
+
+          <!-- APEX STRATEGIES -->
           <article class="content-card">
+            <p class="eyebrow">BACKEND & DATABASES</p>
             <h2>Apex Strategies</h2>
+
             <p>
-              A software project exploring backend development, database
-              management and business process solutions.
+              <strong>The problem:</strong>
+              Business workflows and information can become difficult to
+              organise when processes are disconnected.
             </p>
+
+            <p>
+              <strong>My solution:</strong>
+              A software project exploring backend systems, database management
+              and structured business workflows.
+            </p>
+
+            <p>
+              <strong>Technology:</strong>
+              Python, FastAPI and PostgreSQL.
+            </p>
+
             <span class="project-status">In Development</span>
           </article>
 
+          <!-- APEX GOLDBOT -->
           <article class="content-card">
-            <h2>IT Support System</h2>
+            <p class="eyebrow">PYTHON & DATA</p>
+            <h2>ApexGoldBot</h2>
+
             <p>
-              A planned project exploring incident management, support tickets,
-              issue tracking and service workflows.
+              <strong>The problem:</strong>
+              Analysing market data manually can make strategy evaluation
+              difficult and inconsistent.
             </p>
+
+            <p>
+              <strong>My solution:</strong>
+              An experimental project using historical market data and
+              machine-learning techniques to investigate trading strategies and
+              risk.
+            </p>
+
+            <p>
+              <strong>Technology:</strong>
+              Python, Pandas, NumPy, Scikit-learn and MetaTrader 5.
+            </p>
+
+            <span class="project-status">In Development</span>
+          </article>
+
+          <!-- IT SUPPORT SYSTEM -->
+          <article class="content-card">
+            <p class="eyebrow">SYSTEMS & IT SUPPORT</p>
+            <h2>IT Support System</h2>
+
+            <p>
+              <strong>The problem:</strong>
+              IT incidents can be difficult to track when requests and
+              resolutions are scattered across different channels.
+            </p>
+
+            <p>
+              <strong>My solution:</strong>
+              A planned support management system for incident reporting, ticket
+              tracking and support workflows.
+            </p>
+
+            <p>
+              <strong>Focus:</strong>
+              IT service management and systems analysis.
+            </p>
+
             <span class="project-status">Planned</span>
           </article>
 
+          <!-- SOFTWARE QA LAB -->
           <article class="content-card">
+            <p class="eyebrow">SOFTWARE TESTING</p>
             <h2>Software QA Lab</h2>
+
             <p>
-              A planned testing project covering test cases, defect tracking and
-              software quality assurance.
+              <strong>The problem:</strong>
+              Software defects can go unnoticed without structured testing and
+              documentation.
             </p>
+
+            <p>
+              <strong>My solution:</strong>
+              A planned testing project covering test cases, defect reporting
+              and functional testing.
+            </p>
+
+            <p>
+              <strong>Focus:</strong>
+              Software quality assurance and testing.
+            </p>
+
             <span class="project-status">Planned</span>
           </article>
+        </div>
+
+        <div class="content-card">
+          <h2>Still a work in progress.</h2>
+
+          <p>
+            Each project gives me an opportunity to learn something new,
+            troubleshoot problems and improve my understanding of technology.
+          </p>
+
+          <p>
+            I'll continue adding project previews, development notes and
+            demonstrations as the work progresses.
+          </p>
+
+          <a href="contact.html" class="btn btn-primary">Get in touch</a>
         </div>
       </section>
     </main>
 
     <footer>
-      <p>© 2026 Mpho Thanwane. IT Portfolio.</p>
+      <p>
+        &copy; 2026 Mpho Thanwane. Built with purpose and a lot of learning.
+      </p>
     </footer>
   </body>
 </html>
