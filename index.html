@@ -6,20 +6,23 @@
 
     <meta
       name="description"
-      content="I'm Mpho Thanwane, a BSc Information Technology student building practical software and exploring IT systems, databases and development."
+      content="Mpho Thanwane — BSc Information Technology student exploring software development, databases and IT systems."
     />
+
+    <meta name="theme-color" content="#101820" />
 
     <title>Home | Mpho Thanwane</title>
 
     <link rel="stylesheet" href="assets/css/style.css" />
+    <link rel="stylesheet" href="assets/css/home.css" />
   </head>
 
-  <body>
-    <header>
-      <nav class="navbar">
-        <a href="index.html" class="logo">MPHO<span>.</span></a>
+  <body class="home-redesign">
+    <header class="home-header">
+      <nav class="home-nav">
+        <a href="index.html" class="home-logo">MPHO<span>.</span></a>
 
-        <ul class="nav-links">
+        <ul class="home-nav-links">
           <li><a href="index.html" class="active">Home</a></li>
           <li><a href="about.html">About</a></li>
           <li><a href="projects.html">Projects</a></li>
@@ -30,96 +33,265 @@
     </header>
 
     <main>
-      <!-- INTRODUCTION -->
-      <section class="hero">
-        <p class="eyebrow">BSc INFORMATION TECHNOLOGY STUDENT</p>
+      <!-- HERO -->
 
-        <h1>
-          Hi, I'm Mpho.<br />
-          I like <span>building things.</span>
-        </h1>
+      <section class="home-hero">
+        <div class="home-hero-content">
+          <p class="home-eyebrow">BSc INFORMATION TECHNOLOGY STUDENT</p>
 
-        <p class="hero-description">
-          I'm an IT student who enjoys understanding how technology works and
-          finding ways to put it to practical use. I spend my time learning,
-          experimenting and building projects that help me turn what I study
-          into something real.
-        </p>
+          <h1>
+            Hi, I'm Mpho.<br />
+            Driven by <em>Creating</em> practical solutions.
+          </h1>
 
-        <div class="hero-buttons">
-          <a href="projects.html" class="btn btn-primary">
-            See what I'm building
-          </a>
+          <p class="home-hero-description">
+            I'm an IT student who enjoys understanding how technology works and
+            finding ways to put it to practical use.
+          </p>
 
-          <a href="about.html" class="btn btn-secondary"> Get to know me </a>
+          <div class="home-buttons">
+            <a href="projects.html" class="home-button home-button-gold">
+              See what I'm building <span>→</span>
+            </a>
+
+            <a href="about.html" class="home-button home-button-outline">
+              Get to know me <span>→</span>
+            </a>
+          </div>
+        </div>
+
+        <div class="home-scroll">
+          <span></span>
+          SCROLL DOWN
         </div>
       </section>
 
-      <!-- CURRENT PROJECTS -->
-      <section class="page-section">
-        <p class="eyebrow">BEYOND THE LEARNING SPACE</p>
+      <!-- ABOUT INTRODUCTION -->
 
-        <h2>Things I'm working on.</h2>
+      <section class="home-about">
+        <div class="home-about-heading">
+          <p class="home-eyebrow">A LITTLE ABOUT ME</p>
 
-        <p>
-          I believe the best way to learn technology is to work with it. These
-          are some of the projects I'm currently developing.
-        </p>
-
-        <div class="project-grid">
-          <article class="project-card">
-            <h3>TripLog</h3>
-
-            <p>
-              A mobile application I'm developing to record vehicle trips and
-              keep track of odometer readings.
-            </p>
-
-            <span class="project-status"> In Development </span>
-          </article>
-
-          <article class="project-card">
-            <h3>Apex Strategies</h3>
-
-            <p>
-              A backend development project exploring APIs, database management
-              and practical business workflows.
-            </p>
-
-            <span class="project-status"> In Development </span>
-          </article>
+          <h2>
+            Curious by nature.<br />
+            <em>Practical by design.</em>
+          </h2>
         </div>
 
-        <div class="hero-buttons">
-          <a href="projects.html" class="btn btn-secondary">
-            View all projects
+        <div class="home-about-copy">
+          <p>
+            Exploring how software, databases and IT systems come together to
+            solve real-world problems.
+          </p>
+
+          <a href="about.html" class="home-about-link">
+            Discover my journey <span>→</span>
           </a>
         </div>
+      </section>
+
+      <!-- PROJECTS -->
+
+      <section class="home-projects">
+        <div class="home-section-heading">
+          <p class="home-eyebrow">BEYOND THE LEARNING SPACE</p>
+
+          <h2>Things I'm <em>working</em> on.</h2>
+
+          <p>Practical projects. Real problems. Continuous learning.</p>
+        </div>
+
+        <div class="home-project-grid">
+          <!-- TRIPLOG -->
+
+          <article class="home-project-card">
+            <a
+              href="projects/triplog.html"
+              class="home-project-image"
+              aria-label="Explore TripLog"
+            >
+              <img
+                src="assets/images/projects/triplog/triplog-dashboard.webp"
+                alt="TripLog application dashboard"
+              />
+            </a>
+
+            <div class="home-project-info">
+              <div>
+                <p class="home-project-number">01 / MOBILE APPLICATION</p>
+
+                <h3>TripLog</h3>
+
+                <p>
+                  A mobile application for recording vehicle trips and tracking
+                  odometer readings.
+                </p>
+              </div>
+
+              <div class="home-project-bottom">
+                <span class="home-status">IN DEVELOPMENT</span>
+
+                <a href="projects/triplog.html" class="home-project-link">
+                  Explore <span>→</span>
+                </a>
+              </div>
+            </div>
+          </article>
+
+          <!-- APEX STRATEGIES -->
+
+          <article class="home-project-card">
+            <a
+              href="projects.html"
+              class="home-project-image apex-image"
+              aria-label="Explore Apex Strategies"
+            >
+              <div class="apex-visual">
+                <span class="apex-symbol">A</span>
+
+                <span class="apex-name"> APEX STRATEGIES </span>
+
+                <span class="apex-caption"> BACKEND · DATABASE · SYSTEMS </span>
+              </div>
+            </a>
+
+            <div class="home-project-info">
+              <div>
+                <p class="home-project-number">02 / BACKEND DEVELOPMENT</p>
+
+                <h3>Apex Strategies</h3>
+
+                <p>
+                  Exploring APIs, database management and structured business
+                  workflows.
+                </p>
+              </div>
+
+              <div class="home-project-bottom">
+                <span class="home-status">IN DEVELOPMENT</span>
+
+                <a href="projects.html" class="home-project-link">
+                  Explore <span>→</span>
+                </a>
+              </div>
+            </div>
+          </article>
+        </div>
+
+        <div class="home-all-projects">
+          <a href="projects.html" class="home-button home-button-dark">
+            View all projects <span>→</span>
+          </a>
+        </div>
+      </section>
+
+      <!-- TECHNICAL SKILLS -->
+
+      <section class="home-skills">
+        <div class="home-skills-heading">
+          <p class="home-eyebrow">TOOLS & TECHNOLOGIES</p>
+
+          <h2>Technology I'm <em>working with.</em></h2>
+        </div>
+
+        <div class="home-skills-grid">
+          <a href="skills.html" class="home-skill">
+            <img src="https://cdn.simpleicons.org/python/3776AB" alt="Python" />
+            <span>Python</span>
+          </a>
+
+          <a href="skills.html" class="home-skill">
+            <img src="https://cdn.simpleicons.org/php/777BB4" alt="PHP" />
+            <span>PHP</span>
+          </a>
+
+          <a href="skills.html" class="home-skill">
+            <img
+              src="https://cdn.simpleicons.org/postgresql/4169E1"
+              alt="PostgreSQL"
+            />
+            <span>PostgreSQL</span>
+          </a>
+
+          <a href="skills.html" class="home-skill">
+            <img src="https://cdn.simpleicons.org/html5/E34F26" alt="HTML5" />
+            <span>HTML5</span>
+          </a>
+
+          <a href="skills.html" class="home-skill">
+            <img src="https://cdn.simpleicons.org/css/1572B6" alt="CSS3" />
+            <span>CSS3</span>
+          </a>
+
+          <a href="skills.html" class="home-skill">
+            <img
+              src="https://cdn.simpleicons.org/fastapi/009688"
+              alt="FastAPI"
+            />
+            <span>FastAPI</span>
+          </a>
+
+          <a href="skills.html" class="home-skill">
+            <img src="https://cdn.simpleicons.org/git/F05032" alt="Git" />
+            <span>Git</span>
+          </a>
+
+          <a href="skills.html" class="home-skill">
+            <img
+              src="https://img.icons8.com/color/96/microsoft-excel-2019--v1.png"
+              alt="Microsoft Excel"
+            />
+            <span>Excel</span>
+          </a>
+        </div>
+
+        <a href="skills.html" class="home-skills-link">
+          Explore all skills <span>→</span>
+        </a>
       </section>
 
       <!-- INTERESTS -->
-      <section class="page-section">
-        <p class="eyebrow">AREAS I'M EXPLORING</p>
 
-        <h2>Where my interests lie.</h2>
+      <section class="home-interests">
+        <div class="home-interests-content">
+          <p class="home-eyebrow">AREAS I'M EXPLORING</p>
 
-        <p>
-          Software development, databases, IT systems and technical support are
-          areas I enjoy exploring. I'm interested in understanding not just how
-          something is built, but how it works, where it can fail and how it can
-          be improved.
-        </p>
+          <h2>Where my <em>interests</em> lie.</h2>
 
-        <div class="hero-buttons">
-          <a href="skills.html" class="btn btn-primary"> Explore my skills </a>
+          <p>
+            Software development, databases, IT systems and technical support.
+          </p>
 
-          <a href="contact.html" class="btn btn-secondary"> Get in touch </a>
+          <div class="home-buttons">
+            <a href="skills.html" class="home-button home-button-gold">
+              Explore my skills <span>→</span>
+            </a>
+
+            <a href="contact.html" class="home-button home-button-outline">
+              Get in touch <span>→</span>
+            </a>
+          </div>
+        </div>
+
+        <div class="home-interests-decoration">
+          <span>DEVELOPMENT</span>
+          <span>DATABASES</span>
+          <span>IT SYSTEMS</span>
+          <span>PROBLEM SOLVING</span>
         </div>
       </section>
     </main>
 
-    <footer>
-      <p>© 2026 Mpho Thanwane. Built with purpose and a lot of learning.</p>
+    <!-- FOOTER -->
+
+    <footer class="home-footer">
+      <div class="home-footer-content">
+        <p>© 2026 Mpho Thanwane. Built with purpose and a lot of learning.</p>
+
+        <a href="contact.html">Get in touch ↗</a>
+      </div>
+
+      <div class="home-footer-brand">MPHO<span>.</span></div>
     </footer>
   </body>
 </html>

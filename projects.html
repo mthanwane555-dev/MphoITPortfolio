@@ -3,67 +3,28 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
     <meta
       name="description"
-      content="Explore software, database and IT projects by Mpho Thanwane."
+      content="Explore Mpho Thanwane's projects in software development, data science, databases and IT systems."
     />
+
     <title>Projects | Mpho Thanwane</title>
+
     <link rel="stylesheet" href="assets/css/style.css" />
+    <link rel="stylesheet" href="assets/css/home.css" />
+    <link rel="stylesheet" href="assets/css/projects.css" />
 
-    <style>
-      .project-link {
-        display: block;
-        height: 100%;
-        color: inherit;
-        text-decoration: none;
-        border-radius: 12px;
-        cursor: pointer;
-      }
-
-      .project-link .content-card {
-        height: 100%;
-        max-width: none;
-        margin: 0;
-        transition:
-          border-color 0.2s ease,
-          transform 0.2s ease;
-      }
-
-      .project-link:hover .content-card {
-        border-color: #38bdf8;
-        transform: translateY(-4px);
-      }
-
-      .project-link:focus-visible {
-        outline: 2px solid #38bdf8;
-        outline-offset: 4px;
-      }
-
-      .project-visit {
-        display: inline-block;
-        margin-top: 16px;
-        color: #38bdf8;
-        font-weight: bold;
-        font-size: 0.9rem;
-      }
-
-      .project-grid {
-        align-items: stretch;
-      }
-
-      .project-grid > .content-card {
-        max-width: none;
-        margin: 0;
-      }
-    </style>
+    <!-- Simple Icons -->
+    <link rel="preconnect" href="https://cdn.simpleicons.org" />
   </head>
 
-  <body>
-    <header>
-      <nav class="navbar">
-        <a href="index.html" class="logo">MPHO<span>.</span></a>
+  <body class="home-redesign projects-redesign">
+    <header class="home-header">
+      <nav class="home-nav">
+        <a href="index.html" class="home-logo">MPHO<span>.</span></a>
 
-        <ul class="nav-links">
+        <ul class="home-nav-links">
           <li><a href="index.html">Home</a></li>
           <li><a href="about.html">About</a></li>
           <li><a href="projects.html" class="active">Projects</a></li>
@@ -74,178 +35,491 @@
     </header>
 
     <main>
-      <section class="page-section">
-        <p class="eyebrow">MY WORK & EXPERIMENTS</p>
+      <!-- INTRODUCTION -->
+      <section class="projects-intro">
+        <div class="projects-intro-content">
+          <p class="home-eyebrow">MY WORK & EXPERIMENTS</p>
 
-        <h1>
-          Ideas are good.
-          <span>Building them is better.</span>
-        </h1>
+          <h1>
+            Ideas are good.
+            <em>Building them is better.</em>
+          </h1>
 
-        <p class="page-description">
-          This is where I put what I learn into practice. Explore the projects
-          I'm developing, the problems I'm trying to solve and the technologies
-          I'm learning along the way.
-        </p>
+          <p class="projects-intro-description">
+            A collection of projects where I explore technology, solve practical
+            problems and put what I learn into practice.
+          </p>
 
-        <div class="project-grid">
-          <!-- TRIPLOG: CLICKABLE -->
-          <a
-            href="projects/triplog.html"
-            class="project-link"
-            aria-label="Explore the TripLog project"
-          >
-            <article class="content-card">
-              <p class="eyebrow">MOBILE DEVELOPMENT</p>
-              <h2>TripLog</h2>
-
-              <p>
-                <strong>The problem:</strong>
-                Keeping accurate vehicle mileage and travel records manually can
-                be repetitive and difficult to maintain.
-              </p>
-
-              <p>
-                <strong>My solution:</strong>
-                A mobile vehicle logbook that records daily trips, tracks
-                odometer readings and organises business and private travel.
-              </p>
-
-              <p>
-                <strong>Technology:</strong>
-                Flutter, Dart, JSON, SharedPreferences, Geolocator and Excel.
-              </p>
-
-              <span class="project-status">In Development</span>
-
-              <span class="project-visit">Explore project</span>
-            </article>
-          </a>
-
-          <!-- APEX STRATEGIES -->
-          <article class="content-card">
-            <p class="eyebrow">BACKEND & DATABASES</p>
-            <h2>Apex Strategies</h2>
-
-            <p>
-              <strong>The problem:</strong>
-              Business workflows and information can become difficult to
-              organise when processes are disconnected.
-            </p>
-
-            <p>
-              <strong>My solution:</strong>
-              A software project exploring backend systems, database management
-              and structured business workflows.
-            </p>
-
-            <p>
-              <strong>Technology:</strong>
-              Python, FastAPI and PostgreSQL.
-            </p>
-
-            <span class="project-status">In Development</span>
-          </article>
-
-          <!-- APEX GOLDBOT -->
-          <article class="content-card">
-            <p class="eyebrow">PYTHON & DATA</p>
-            <h2>ApexGoldBot</h2>
-
-            <p>
-              <strong>The problem:</strong>
-              Analysing market data manually can make strategy evaluation
-              difficult and inconsistent.
-            </p>
-
-            <p>
-              <strong>My solution:</strong>
-              An experimental project using historical market data and
-              machine-learning techniques to investigate trading strategies and
-              risk.
-            </p>
-
-            <p>
-              <strong>Technology:</strong>
-              Python, Pandas, NumPy, Scikit-learn and MetaTrader 5.
-            </p>
-
-            <span class="project-status">In Development</span>
-          </article>
-
-          <!-- IT SUPPORT SYSTEM -->
-          <article class="content-card">
-            <p class="eyebrow">SYSTEMS & IT SUPPORT</p>
-            <h2>IT Support System</h2>
-
-            <p>
-              <strong>The problem:</strong>
-              IT incidents can be difficult to track when requests and
-              resolutions are scattered across different channels.
-            </p>
-
-            <p>
-              <strong>My solution:</strong>
-              A planned support management system for incident reporting, ticket
-              tracking and support workflows.
-            </p>
-
-            <p>
-              <strong>Focus:</strong>
-              IT service management and systems analysis.
-            </p>
-
-            <span class="project-status">Planned</span>
-          </article>
-
-          <!-- SOFTWARE QA LAB -->
-          <article class="content-card">
-            <p class="eyebrow">SOFTWARE TESTING</p>
-            <h2>Software QA Lab</h2>
-
-            <p>
-              <strong>The problem:</strong>
-              Software defects can go unnoticed without structured testing and
-              documentation.
-            </p>
-
-            <p>
-              <strong>My solution:</strong>
-              A planned testing project covering test cases, defect reporting
-              and functional testing.
-            </p>
-
-            <p>
-              <strong>Focus:</strong>
-              Software quality assurance and testing.
-            </p>
-
-            <span class="project-status">Planned</span>
-          </article>
+          <div class="projects-intro-meta">
+            <span>SOFTWARE DEVELOPMENT</span>
+            <span>DATA SCIENCE</span>
+            <span>IT SYSTEMS</span>
+          </div>
         </div>
 
-        <div class="content-card">
-          <h2>Still a work in progress.</h2>
+        <div class="projects-intro-number">
+          <span>01 — 06</span>
+          <p>PROJECT COLLECTION</p>
+        </div>
+      </section>
+
+      <!-- PROJECT COLLECTION -->
+      <section class="projects-collection">
+        <div class="projects-section-heading">
+          <div>
+            <p class="home-eyebrow">SELECTED WORK</p>
+            <h2>Things I'm <em>working on.</em></h2>
+          </div>
 
           <p>
-            Each project gives me an opportunity to learn something new,
-            troubleshoot problems and improve my understanding of technology.
+            Each project represents a different area of technology I'm exploring
+            and developing.
           </p>
+        </div>
+
+        <div class="projects-visual-grid">
+          <!-- 01 TRIPLOG -->
+          <a
+            href="projects/triplog.html"
+            class="project-card project-card-link"
+          >
+            <div class="project-card-image triplog-image">
+              <img
+                src="assets/images/projects/triplog/triplog-dashboard.webp"
+                alt="TripLog mobile application dashboard"
+              />
+              <span class="project-image-number">01</span>
+            </div>
+
+            <div class="project-card-content">
+              <div class="project-card-top">
+                <p class="project-category">MOBILE DEVELOPMENT</p>
+                <span class="project-card-status">IN DEVELOPMENT</span>
+              </div>
+
+              <h3>TripLog</h3>
+
+              <p class="project-description">
+                A mobile vehicle logbook designed to simplify mileage tracking,
+                daily trip records and travel management.
+              </p>
+
+              <div class="project-technologies">
+                <span class="project-tech-icon" data-name="Flutter">
+                  <img
+                    src="https://cdn.simpleicons.org/flutter/02569B"
+                    alt="Flutter"
+                  />
+                </span>
+
+                <span class="project-tech-icon" data-name="Dart">
+                  <img
+                    src="https://cdn.simpleicons.org/dart/0175C2"
+                    alt="Dart"
+                  />
+                </span>
+
+                <span class="project-tech-icon" data-name="JSON">
+                  <img
+                    src="https://cdn.simpleicons.org/json/292929"
+                    alt="JSON"
+                  />
+                </span>
+
+                <span class="project-tech-icon" data-name="Microsoft Excel">
+                  <img
+                    src="https://cdn.simpleicons.org/microsoftexcel/217346"
+                    alt="Microsoft Excel"
+                  />
+                </span>
+              </div>
+
+              <span class="project-explore">
+                Explore project <span>↗</span>
+              </span>
+            </div>
+          </a>
+
+          <!-- 02 APEX STRATEGIES -->
+          <article class="project-card">
+            <div class="project-card-image apex-project-image">
+              <div class="apex-project-visual">
+                <span class="apex-project-symbol">A.</span>
+                <span class="apex-project-name">APEX STRATEGIES</span>
+                <span class="apex-project-caption">
+                  BACKEND · SYSTEMS · DATABASES
+                </span>
+              </div>
+
+              <span class="project-image-number">02</span>
+            </div>
+
+            <div class="project-card-content">
+              <div class="project-card-top">
+                <p class="project-category">BACKEND & DATABASES</p>
+                <span class="project-card-status">IN DEVELOPMENT</span>
+              </div>
+
+              <h3>Apex Strategies</h3>
+
+              <p class="project-description">
+                A software project exploring backend development, database
+                management and structured business workflows.
+              </p>
+
+              <div class="project-technologies">
+                <span class="project-tech-icon" data-name="Python">
+                  <img
+                    src="https://cdn.simpleicons.org/python/3776AB"
+                    alt="Python"
+                  />
+                </span>
+
+                <span class="project-tech-icon" data-name="FastAPI">
+                  <img
+                    src="https://cdn.simpleicons.org/fastapi/009688"
+                    alt="FastAPI"
+                  />
+                </span>
+
+                <span class="project-tech-icon" data-name="PostgreSQL">
+                  <img
+                    src="https://cdn.simpleicons.org/postgresql/4169E1"
+                    alt="PostgreSQL"
+                  />
+                </span>
+              </div>
+
+              <span class="project-explore project-not-linked">
+                Development in progress
+              </span>
+            </div>
+          </article>
+
+          <!-- 03 CREDIT RISK -->
+          <a
+            href="projects/credit-risk.html"
+            class="project-card project-card-link"
+          >
+            <div class="project-card-image credit-risk-image">
+              <div class="credit-risk-visual">
+                <div class="credit-visual-heading">
+                  <span>CREDIT RISK ANALYSIS</span>
+                  <span>ML MODEL</span>
+                </div>
+
+                <div class="credit-visual-content">
+                  <div class="credit-visual-sidebar">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                  </div>
+
+                  <div class="credit-visual-chart">
+                    <div class="credit-chart-label">MODEL EVALUATION</div>
+
+                    <div class="credit-chart-bars">
+                      <span style="height: 42%"></span>
+                      <span style="height: 68%"></span>
+                      <span style="height: 54%"></span>
+                      <span style="height: 82%"></span>
+                      <span style="height: 64%"></span>
+                    </div>
+
+                    <div class="credit-chart-line"></div>
+                  </div>
+                </div>
+
+                <div class="credit-visual-footer">
+                  PYTHON / PANDAS / SCIKIT-LEARN
+                </div>
+              </div>
+
+              <span class="project-image-number">03</span>
+            </div>
+
+            <div class="project-card-content">
+              <div class="project-card-top">
+                <p class="project-category">DATA SCIENCE & MACHINE LEARNING</p>
+                <span class="project-card-status">ACADEMIC PROJECT</span>
+              </div>
+
+              <h3>Credit Risk Prediction</h3>
+
+              <p class="project-description">
+                An academic machine-learning project exploring how
+                classification models can support credit risk assessment.
+              </p>
+
+              <div class="project-technologies">
+                <span class="project-tech-icon" data-name="Python">
+                  <img
+                    src="https://cdn.simpleicons.org/python/3776AB"
+                    alt="Python"
+                  />
+                </span>
+
+                <span class="project-tech-icon" data-name="Pandas">
+                  <img
+                    src="https://cdn.simpleicons.org/pandas/150458"
+                    alt="Pandas"
+                  />
+                </span>
+
+                <span class="project-tech-icon" data-name="Scikit-learn">
+                  <img
+                    src="https://cdn.simpleicons.org/scikitlearn/F7931E"
+                    alt="Scikit-learn"
+                  />
+                </span>
+
+                <span class="project-tech-icon" data-name="Jupyter">
+                  <img
+                    src="https://cdn.simpleicons.org/jupyter/F37626"
+                    alt="Jupyter"
+                  />
+                </span>
+              </div>
+
+              <span class="project-explore">
+                Explore project <span>↗</span>
+              </span>
+            </div>
+          </a>
+
+          <!-- 04 APEX GOLDBOT -->
+          <article class="project-card">
+            <div class="project-card-image goldbot-image">
+              <div class="goldbot-visual">
+                <div class="goldbot-topline">
+                  <span>APEX GOLD BOT</span>
+                  <span>MARKET RESEARCH</span>
+                </div>
+
+                <div class="goldbot-chart">
+                  <span style="height: 35%"></span>
+                  <span style="height: 47%"></span>
+                  <span style="height: 40%"></span>
+                  <span style="height: 59%"></span>
+                  <span style="height: 51%"></span>
+                  <span style="height: 70%"></span>
+                  <span style="height: 62%"></span>
+                  <span style="height: 79%"></span>
+                  <span style="height: 68%"></span>
+                  <span style="height: 88%"></span>
+                </div>
+
+                <div class="goldbot-bottomline">
+                  HISTORICAL DATA · STRATEGY TESTING · RISK
+                </div>
+              </div>
+
+              <span class="project-image-number">04</span>
+            </div>
+
+            <div class="project-card-content">
+              <div class="project-card-top">
+                <p class="project-category">PYTHON & DATA</p>
+                <span class="project-card-status">IN DEVELOPMENT</span>
+              </div>
+
+              <h3>ApexGoldBot</h3>
+
+              <p class="project-description">
+                An experimental project using historical market data and
+                machine-learning techniques to investigate trading strategies
+                and risk.
+              </p>
+
+              <div class="project-technologies">
+                <span class="project-tech-icon" data-name="Python">
+                  <img
+                    src="https://cdn.simpleicons.org/python/3776AB"
+                    alt="Python"
+                  />
+                </span>
+
+                <span class="project-tech-icon" data-name="Pandas">
+                  <img
+                    src="https://cdn.simpleicons.org/pandas/150458"
+                    alt="Pandas"
+                  />
+                </span>
+
+                <span class="project-tech-icon" data-name="Scikit-learn">
+                  <img
+                    src="https://cdn.simpleicons.org/scikitlearn/F7931E"
+                    alt="Scikit-learn"
+                  />
+                </span>
+
+                <span
+                  class="project-tech-icon project-tech-mt5"
+                  data-name="MetaTrader 5"
+                >
+                  <span>MT5</span>
+                </span>
+              </div>
+
+              <span class="project-explore project-not-linked">
+                Development in progress
+              </span>
+            </div>
+          </article>
+
+          <!-- 05 IT SUPPORT SYSTEM -->
+          <article class="project-card">
+            <div class="project-card-image support-image">
+              <div class="support-visual">
+                <div class="support-window">
+                  <div class="support-window-top">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                  </div>
+
+                  <div class="support-window-body">
+                    <div class="support-sidebar"></div>
+
+                    <div class="support-tickets">
+                      <span></span>
+                      <span></span>
+                      <span></span>
+                      <span></span>
+                    </div>
+                  </div>
+                </div>
+
+                <p>IT SERVICE MANAGEMENT</p>
+              </div>
+
+              <span class="project-image-number">05</span>
+            </div>
+
+            <div class="project-card-content">
+              <div class="project-card-top">
+                <p class="project-category">SYSTEMS & IT SUPPORT</p>
+                <span class="project-card-status planned-status">PLANNED</span>
+              </div>
+
+              <h3>IT Support System</h3>
+
+              <p class="project-description">
+                A planned support management system for incident reporting,
+                ticket tracking and structured support workflows.
+              </p>
+
+              <div class="project-technologies project-concept-icons">
+                <span class="project-tech-icon" data-name="Incident Management">
+                  <span>!</span>
+                </span>
+
+                <span class="project-tech-icon" data-name="Ticket Tracking">
+                  <span>#</span>
+                </span>
+
+                <span class="project-tech-icon" data-name="Database Design">
+                  <span>DB</span>
+                </span>
+              </div>
+
+              <span class="project-explore project-not-linked">
+                Planned project
+              </span>
+            </div>
+          </article>
+
+          <!-- 06 SOFTWARE QA LAB -->
+          <article class="project-card">
+            <div class="project-card-image qa-image">
+              <div class="qa-visual">
+                <div class="qa-checklist">
+                  <div><span>✓</span><i></i></div>
+                  <div><span>✓</span><i></i></div>
+                  <div><span>!</span><i></i></div>
+                  <div><span>✓</span><i></i></div>
+                </div>
+
+                <p>QUALITY ASSURANCE</p>
+              </div>
+
+              <span class="project-image-number">06</span>
+            </div>
+
+            <div class="project-card-content">
+              <div class="project-card-top">
+                <p class="project-category">SOFTWARE TESTING</p>
+                <span class="project-card-status planned-status">PLANNED</span>
+              </div>
+
+              <h3>Software QA Lab</h3>
+
+              <p class="project-description">
+                A planned testing project covering test cases, functional
+                testing, defect reporting and software quality assurance.
+              </p>
+
+              <div class="project-technologies project-concept-icons">
+                <span class="project-tech-icon" data-name="Test Cases">
+                  <span>TC</span>
+                </span>
+
+                <span class="project-tech-icon" data-name="Functional Testing">
+                  <span>✓</span>
+                </span>
+
+                <span class="project-tech-icon" data-name="Defect Reporting">
+                  <span>!</span>
+                </span>
+              </div>
+
+              <span class="project-explore project-not-linked">
+                Planned project
+              </span>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <!-- CLOSING SECTION -->
+      <section class="projects-closing">
+        <div>
+          <p class="home-eyebrow">ALWAYS LEARNING</p>
+
+          <h2>
+            The work doesn't
+            <em>stop here.</em>
+          </h2>
 
           <p>
-            I'll continue adding project previews, development notes and
-            demonstrations as the work progresses.
+            These projects are part of an ongoing journey of learning,
+            experimenting and building practical technology solutions.
           </p>
 
-          <a href="contact.html" class="btn btn-primary">Get in touch</a>
+          <a href="contact.html" class="home-button home-button-gold">
+            Get in touch <span>↗</span>
+          </a>
+        </div>
+
+        <div class="projects-closing-mark">
+          <span>MPHO.</span>
+          <p>BUILDING WITH PURPOSE</p>
         </div>
       </section>
     </main>
 
-    <footer>
-      <p>
-        &copy; 2026 Mpho Thanwane. Built with purpose and a lot of learning.
-      </p>
+    <!-- FOOTER -->
+    <footer class="home-footer">
+      <div class="home-footer-content">
+        <p>
+          &copy; 2026 Mpho Thanwane. Built with purpose and a lot of learning.
+        </p>
+
+        <a href="index.html">Back to home ↑</a>
+      </div>
+
+      <div class="home-footer-brand">MPHO<span>.</span></div>
     </footer>
   </body>
 </html>
