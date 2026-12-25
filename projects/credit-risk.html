@@ -1,0 +1,391 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <meta
+      name="description"
+      content="Credit Risk Prediction — a machine learning project exploring credit risk classification using Python and Scikit-learn."
+    />
+
+    <title>Credit Risk Prediction | Mpho Thanwane</title>
+
+    <link rel="stylesheet" href="../assets/css/style.css" />
+    <link rel="stylesheet" href="../assets/css/home.css" />
+    <link rel="stylesheet" href="../assets/css/project-detail.css" />
+  </head>
+
+  <body>
+    <div class="project-detail">
+      <!-- HEADER -->
+      <header class="project-detail-header">
+        <nav class="project-detail-nav">
+          <a href="../index.html" class="project-detail-logo">
+            MPHO<span>.</span>
+          </a>
+
+          <ul class="project-detail-links">
+            <li><a href="../index.html">Home</a></li>
+            <li><a href="../about.html">About</a></li>
+            <li><a href="../projects.html" class="active">Projects</a></li>
+            <li><a href="../skills.html">Skills</a></li>
+            <li><a href="../contact.html">Contact</a></li>
+          </ul>
+        </nav>
+      </header>
+
+      <!-- PROJECT INTRODUCTION -->
+      <section class="project-detail-hero">
+        <div class="project-detail-hero-content">
+          <p class="project-detail-eyebrow">DATA SCIENCE & MACHINE LEARNING</p>
+
+          <h1>Credit Risk Prediction<span>.</span></h1>
+
+          <p class="project-detail-description">
+            An exploratory machine learning project investigating how
+            classification algorithms can identify potential loan default risk
+            using historical borrower information.
+          </p>
+
+          <span class="project-detail-status">Completed Academic Project</span>
+        </div>
+      </section>
+
+      <!-- THE PROBLEM -->
+      <section class="project-detail-section">
+        <div class="project-detail-section-inner">
+          <p class="project-detail-eyebrow">THE PROBLEM</p>
+
+          <h2>Understanding credit risk through data.</h2>
+
+          <p>
+            Lending institutions need to assess the likelihood that borrowers
+            will repay their loans. Analysing borrower information can help
+            identify patterns associated with repayment behaviour and potential
+            defaults.
+          </p>
+
+          <p>
+            This project explores how machine learning classification techniques
+            can be applied to a credit risk dataset to distinguish between
+            different loan outcomes.
+          </p>
+        </div>
+      </section>
+
+      <!-- THE APPROACH -->
+      <section class="project-detail-section project-detail-section-light">
+        <div class="project-detail-section-inner">
+          <p class="project-detail-eyebrow">THE APPROACH</p>
+
+          <h2>From raw data to predictive models.</h2>
+
+          <p>
+            The project follows a machine learning workflow involving data
+            preparation, exploratory analysis, dimensionality reduction, model
+            training and performance evaluation.
+          </p>
+
+          <div class="project-detail-feature-grid">
+            <div class="project-detail-feature">
+              <h3>Data preparation</h3>
+              <p>
+                Cleaned the dataset, handled missing values, examined outliers
+                and removed duplicate records.
+              </p>
+            </div>
+
+            <div class="project-detail-feature">
+              <h3>Exploratory analysis</h3>
+              <p>
+                Investigated distributions, relationships and patterns in the
+                borrower data.
+              </p>
+            </div>
+
+            <div class="project-detail-feature">
+              <h3>Feature reduction</h3>
+              <p>
+                Applied Principal Component Analysis (PCA) to reduce the
+                dimensionality of the processed dataset.
+              </p>
+            </div>
+
+            <div class="project-detail-feature">
+              <h3>Model comparison</h3>
+              <p>
+                Evaluated Logistic Regression, K-Nearest Neighbours and Decision
+                Tree classifiers.
+              </p>
+            </div>
+
+            <div class="project-detail-feature">
+              <h3>Hyperparameter tuning</h3>
+              <p>
+                Used GridSearchCV and five-fold stratified cross-validation to
+                improve model configuration.
+              </p>
+            </div>
+
+            <div class="project-detail-feature">
+              <h3>Performance evaluation</h3>
+              <p>
+                Compared accuracy, precision, recall and F1-score to understand
+                model performance.
+              </p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- DATASET -->
+      <section class="project-detail-section">
+        <div class="project-detail-section-inner">
+          <p class="project-detail-eyebrow">THE DATA</p>
+
+          <h2>Preparing the dataset.</h2>
+
+          <p>
+            The original dataset contained 32,581 records. Following duplicate
+            removal, 32,416 records remained for analysis.
+          </p>
+
+          <div class="project-detail-feature-grid">
+            <div class="project-detail-feature">
+              <h3>32,581</h3>
+              <p>Original dataset records.</p>
+            </div>
+
+            <div class="project-detail-feature">
+              <h3>165</h3>
+              <p>Duplicate records removed.</p>
+            </div>
+
+            <div class="project-detail-feature">
+              <h3>32,416</h3>
+              <p>Records remaining after deduplication.</p>
+            </div>
+
+            <div class="project-detail-feature">
+              <h3>26 features</h3>
+              <p>Processed features before PCA.</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- MODELS -->
+      <section class="project-detail-section project-detail-section-light">
+        <div class="project-detail-section-inner">
+          <p class="project-detail-eyebrow">MODEL DEVELOPMENT</p>
+
+          <h2>Testing different algorithms.</h2>
+
+          <p>
+            Three classification algorithms were investigated to compare
+            different approaches to predicting credit risk.
+          </p>
+
+          <div class="project-detail-feature-grid">
+            <div class="project-detail-feature">
+              <h3>Logistic Regression</h3>
+              <p>
+                A statistical classification approach used as a baseline for
+                predicting loan outcomes.
+              </p>
+            </div>
+
+            <div class="project-detail-feature">
+              <h3>K-Nearest Neighbours</h3>
+              <p>
+                A distance-based algorithm that classifies observations using
+                nearby data points.
+              </p>
+            </div>
+
+            <div class="project-detail-feature">
+              <h3>Decision Tree</h3>
+              <p>
+                A tree-based algorithm that learns decision rules from the
+                training data.
+              </p>
+            </div>
+          </div>
+
+          <div class="project-detail-note">
+            <strong>Exploring PCA</strong>
+
+            <p>
+              PCA reduced the processed feature set from 26 features to 14
+              principal components while retaining 95.43% of the variance.
+              However, the baseline F1-scores decreased after dimensionality
+              reduction. This demonstrated that reducing features does not
+              automatically improve predictive performance.
+            </p>
+          </div>
+        </div>
+      </section>
+
+      <!-- RESULTS -->
+      <section class="project-detail-section">
+        <div class="project-detail-section-inner">
+          <p class="project-detail-eyebrow">RESULTS & EVALUATION</p>
+
+          <h2>Improving the Decision Tree model.</h2>
+
+          <p>
+            Hyperparameter tuning improved the Decision Tree model's F1-score
+            from 0.7505 to 0.8205 on the held-out test set.
+          </p>
+
+          <div class="project-detail-feature-grid">
+            <div class="project-detail-feature">
+              <h3>93.15%</h3>
+              <p>Test accuracy</p>
+            </div>
+
+            <div class="project-detail-feature">
+              <h3>96.12%</h3>
+              <p>Test precision</p>
+            </div>
+
+            <div class="project-detail-feature">
+              <h3>71.58%</h3>
+              <p>Test recall</p>
+            </div>
+
+            <div class="project-detail-feature">
+              <h3>0.8205</h3>
+              <p>Test F1-score</p>
+            </div>
+          </div>
+
+          <div class="project-detail-note">
+            <strong>Understanding the results</strong>
+
+            <p>
+              Although the model achieved strong accuracy and precision, its
+              recall indicates that some actual default cases were not
+              identified. In credit risk applications, this is an important
+              limitation because missed defaults can have financial
+              consequences.
+            </p>
+
+            <p>
+              The results are based on the project's dataset and evaluation
+              procedure. They should not be interpreted as evidence of
+              production-ready lending performance.
+            </p>
+          </div>
+        </div>
+      </section>
+
+      <!-- TECHNOLOGIES -->
+      <section class="project-detail-section project-detail-section-light">
+        <div class="project-detail-section-inner">
+          <p class="project-detail-eyebrow">UNDER THE HOOD</p>
+
+          <h2>Technology used.</h2>
+
+          <p>
+            The project uses Python-based data analysis and machine learning
+            tools to prepare data, train models and evaluate predictive
+            performance.
+          </p>
+
+          <div class="project-detail-technologies">
+            <div class="project-detail-tech" data-name="Python">
+              <img
+                src="https://cdn.simpleicons.org/python/3776AB"
+                alt="Python"
+              />
+            </div>
+
+            <div class="project-detail-tech" data-name="Pandas">
+              <img
+                src="https://cdn.simpleicons.org/pandas/150458"
+                alt="Pandas"
+              />
+            </div>
+
+            <div class="project-detail-tech" data-name="NumPy">
+              <img src="https://cdn.simpleicons.org/numpy/013243" alt="NumPy" />
+            </div>
+
+            <div class="project-detail-tech" data-name="Scikit-learn">
+              <img
+                src="https://cdn.simpleicons.org/scikitlearn/F7931E"
+                alt="Scikit-learn"
+              />
+            </div>
+
+            <div class="project-detail-tech" data-name="Jupyter">
+              <img
+                src="https://cdn.simpleicons.org/jupyter/F37626"
+                alt="Jupyter"
+              />
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- LEARNING -->
+      <section class="project-detail-section">
+        <div class="project-detail-section-inner">
+          <p class="project-detail-eyebrow">WHAT I LEARNED</p>
+
+          <h2>Understanding the process, not just the prediction.</h2>
+
+          <p>
+            This project provided practical experience in preparing datasets,
+            exploring relationships between variables, applying dimensionality
+            reduction and comparing machine learning algorithms.
+          </p>
+
+          <p>
+            It also strengthened my understanding of model evaluation,
+            hyperparameter tuning, cross-validation and the importance of
+            interpreting results in the context of the problem being solved.
+          </p>
+
+          <div class="project-detail-note">
+            <strong>Key takeaway</strong>
+
+            <p>
+              A model should not be judged by accuracy alone. Precision, recall,
+              F1-score and the consequences of incorrect predictions all matter
+              when evaluating a classification problem.
+            </p>
+          </div>
+
+          <div class="project-detail-actions">
+            <a
+              href="https://github.com/mthanwane555-dev/MphoITPortfolio/blob/main/projects/files/credit_risk_prediction.ipynb"
+              class="project-detail-button"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              View Jupyter Notebook
+            </a>
+
+            <a href="../projects.html" class="project-detail-button">
+              Back to all projects
+            </a>
+          </div>
+        </div>
+      </section>
+
+      <!-- FOOTER -->
+      <footer class="project-detail-footer">
+        <div class="project-detail-footer-inner">
+          <p>
+            &copy; 2026 Mpho Thanwane. Built with purpose and a lot of learning.
+          </p>
+
+          <a href="../projects.html">Explore more projects</a>
+        </div>
+      </footer>
+    </div>
+  </body>
+</html>
